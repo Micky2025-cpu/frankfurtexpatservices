@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Frankfurt Expat Hub</title>
+    <meta name="description" content="Frequently Asked Questions about Frankfurt Expat Hub. Learn about our free tools, service directory, and how to get listed.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --accent: #f093fb;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --success: #4ade80;
+            --warning: #facc15;
+            --danger: #f87171;
+            --gray-100: #f8f9fa;
+            --gray-200: #e9ecef;
+            --gray-300: #dee2e6;
+            --gray-600: #6c757d;
+            --gray-800: #343a40;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--dark);
+            min-height: 100vh;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .logo-text h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+        
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            display: inline-flex;
+            margin: 25px auto 0;
+            padding: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        nav a:hover, nav a.active {
+            background: white;
+            color: var(--primary);
+        }
+        
+        /* Section */
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .section h1 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            font-weight: 700;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            border-bottom: 1px solid var(--gray-300);
+            padding-bottom: 25px;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .faq-question {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .faq-question i {
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+        
+        .faq-answer {
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+        
+        .faq-answer p {
+            margin-bottom: 12px;
+        }
+        
+        .faq-answer p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .faq-answer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .faq-answer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px 0 20px;
+            opacity: 0.8;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 15px 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo-text h1 {
+                font-size: 1.8rem;
+            }
+            
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav a {
+                margin: 5px;
+                padding: 10px 15px;
+                font-size: 0.9rem;
+            }
+            
+            .faq-question {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-globe-europe"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Frankfurt Expat Hub</h1>
+                </div>
+            </div>
+            <p class="tagline">Professional Tools + Services for Frankfurt's International Community</p>
+            
+            <nav>
+                <a href="index.html">Tools</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#directory">Directory</a>
+                <a href="faq.html" class="active">FAQ</a>
+            </nav>
+        </header>
+        
+        <section class="section">
+            <h1>Frequently Asked Questions</h1>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-tools"></i>
+                        <span>Are all the tools on your website really free?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! All our professional tools (QR code generator, PDF converter, image converter, etc.) 
+                        are completely free to use with no hidden fees or premium tiers. We believe in providing 
+                        genuine value to Frankfurt's expat community.</p>
+                        <p>We may introduce premium features in the future, but our core tools will always remain free.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-handshake"></i>
+                        <span>How do you verify the service providers in your directory?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We personally vet every service provider before listing them in our directory. Our verification 
+                        process includes:</p>
+                        <ul style="padding-left: 20px; margin: 10px 0;">
+                            <li>Confirming they speak fluent English</li>
+                            <li>Verifying their business registration and credentials</li>
+                            <li>Checking references and client testimonials</li>
+                            <li>Ensuring they have experience working with expats</li>
+                        </ul>
+                        <p>This ensures you only connect with trusted, qualified professionals.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-briefcase"></i>
+                        <span>How can I list my business in your directory?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We're currently building our directory of trusted English-speaking service providers in Frankfurt! 
+                        If you're a qualified professional who serves the expat community, we'd love to feature you.</p>
+                        <p>Simply visit our <a href="index.html#directory">List Your Service</a> section and fill out the form. 
+                        We're offering <strong>FREE premium listings</strong> for the first qualified providers in each category.</p>
+                        <p>We'll review your submission and contact you within 24-48 hours to discuss next steps.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <span>Do you provide tax or legal advice?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, Frankfurt Expat Hub does not provide tax, legal, or financial advice. We are a directory 
+                        and tool platform that connects you with qualified professionals who can provide such services.</p>
+                        <p>Always consult with a qualified professional before making important decisions about your 
+                        taxes, legal matters, or finances.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Is my personal information safe when I use your tools or contact providers?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We take your privacy seriously. Our tools don't store your files or personal information 
+                        after you use them. When you contact service providers through our directory, your information 
+                        goes directly to them, not through us.</p>
+                        <p>For more details, please review our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-globe-europe"></i>
+                        <span>Do you only serve expats in Frankfurt?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While our primary focus is Frankfurt's international community, our free tools are available 
+                        to anyone worldwide. However, our service directory specifically features professionals who 
+                        serve the Frankfurt area and speak English.</p>
+                        <p>We may expand to other German cities in the future based on demand.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-envelope"></i>
+                        <span>How can I contact you with additional questions?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can reach us through our <a href="contact.html">Contact page</a> or email us directly at 
+                        <strong>hello@frankfurtexpatservices.com</strong>. We typically respond within 24-48 business hours.</p>
+                        <p>For urgent matters related to your business listing, please include "URGENT" in your subject line.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>How often do you update your directory and tools?</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We continuously update our service directory as new qualified providers join and existing 
+                        ones update their information. Our tools receive regular updates for performance improvements 
+                        and new features.</p>
+                        <p>Subscribe to our newsletter to stay informed about new tools, directory updates, and 
+                        Frankfurt expat resources!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="contact.html">Contact</a>
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <p>&copy; 2025 Frankfurt Expat Hub | Connecting International Professionals in Frankfurt</p>
+        </footer>
+    </div>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V4VT4RGBT"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1V4VT4RGBT');
+    </script>
+</body>
+</html>
