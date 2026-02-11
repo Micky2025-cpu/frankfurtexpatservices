@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | Frankfurt Expat Hub</title>
+    <meta name="description" content="Terms of Service for Frankfurt Expat Hub. Understand the terms for using our free tools, expat directory, and services.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-dLelVAGc3P4WlU+5mja5QoyyibVyE6t3pw2xnz0EeF1P5nKsA5E3zWSnZGI7Wgzh7+reOGdIuLb+Dj4qU9CZAQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        :root {
+            --brand-primary: #0f172a;
+            --brand-secondary: #2563eb;
+            --brand-accent: #14b8a6;
+            --text-dark: #111827;
+            --text-muted: #6b7280;
+            --surface: #ffffff;
+            --surface-alt: #f3f6fb;
+            --border: #e5e7eb;
+            --card-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: var(--surface-alt);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .site-header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 32px 0 72px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .site-header::before,
+        .site-header::after {
+            content: "";
+            position: absolute;
+            border-radius: 999px;
+            pointer-events: none;
+        }
+
+        .site-header::before {
+            width: 320px;
+            height: 320px;
+            top: -180px;
+            right: -120px;
+            background: radial-gradient(circle at center, rgba(37, 99, 235, 0.16), rgba(37, 99, 235, 0));
+        }
+
+        .site-header::after {
+            width: 380px;
+            height: 380px;
+            bottom: -260px;
+            left: -200px;
+            background: radial-gradient(circle at center, rgba(20, 184, 166, 0.12), rgba(20, 184, 166, 0));
+        }
+
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            max-width: 1180px;
+            margin: 0 auto 28px;
+            padding: 0 24px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.4rem;
+        }
+
+        .brand h1 {
+            margin: 0;
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 600;
+            font-size: 1.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        nav {
+            background: rgba(15, 23, 42, 0.06);
+            border-radius: 999px;
+            padding: 8px 10px;
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        nav a {
+            color: var(--brand-primary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 10px 20px;
+            border-radius: 999px;
+            transition: background 0.2s ease, color 0.2s ease;
+            opacity: 0.9;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background: var(--brand-primary);
+            color: #fff;
+            opacity: 1;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px 24px;
+            display: grid;
+            gap: 12px;
+        }
+
+        .hero h2 {
+            margin: 0;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+        }
+
+        .hero p {
+            margin: 0;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 700px;
+        }
+
+        main {
+            margin-top: -32px;
+        }
+
+        .section {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 32px 24px 64px;
+        }
+
+        .card-section {
+            background: var(--surface);
+            border-radius: 28px;
+            padding: 44px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .card-section h3 {
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--brand-primary);
+            font-size: 1.6rem;
+        }
+
+        .card-section p {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .card-section ul {
+            margin: 0 0 16px 18px;
+            color: var(--text-muted);
+        }
+
+        .card-section li {
+            margin-bottom: 10px;
+        }
+
+        .policy-meta {
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 28px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 48px 24px 32px;
+            color: var(--text-muted);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .footer-links a:hover {
+            color: var(--brand-primary);
+        }
+
+        @media (max-width: 720px) {
+            .card-section {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="top-nav">
+            <div class="brand">
+                <div class="brand-icon"><i class="fas fa-globe-europe"></i></div>
+                <h1>Frankfurt Expat Hub</h1>
+            </div>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Tools</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#directory">Directory</a>
+                <a href="about.html">About</a>
+                <a href="terms.html" class="active">Terms</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <h2>Terms of Service</h2>
+            <p>The guidelines that govern your use of Frankfurt Expat Hub’s free tools, listings, and resources.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="card-section">
+                <p class="policy-meta">Last updated: January 1, 2025</p>
+
+                <h3>1. Acceptance of Terms</h3>
+                <p>By accessing or using frankfurtexpatservices.com, you agree to these Terms of Service. If you disagree with any term, please discontinue use of the site.</p>
+
+                <h3>2. Description of Service</h3>
+                <p>We provide:</p>
+                <ul>
+                    <li><strong>Free professional tools</strong> such as a QR generator, PDF converter, and other browser-based utilities.</li>
+                    <li><strong>An English-speaking service directory</strong> featuring vetted tax, housing, finance, and lifestyle experts.</li>
+                    <li><strong>Business listings</strong> that help providers reach Frankfurt’s international community.</li>
+                </ul>
+
+                <h3>3. Free Tools Usage</h3>
+                <p>Our tools are offered “as is” for personal, lawful use. You agree not to automate access, infringe on intellectual property, or misuse the tools. We may update or discontinue any tool at any time.</p>
+
+                <h3>4. Service Directory</h3>
+                <p>The directory is informational. We do not guarantee accuracy, availability, or outcomes from contacting listed providers. Frankfurt Expat Hub is not liable for engagements between you and external businesses.</p>
+
+                <h3>5. Business Listings</h3>
+                <p>Providers submitting listings must supply accurate information, comply with local regulations, and update details as needed. We reserve the right to decline or remove listings at our discretion.</p>
+
+                <h3>6. Intellectual Property</h3>
+                <p>All site content—including copy, designs, and software—is owned by Frankfurt Expat Hub or licensors. You may not reproduce or repurpose materials without written permission.</p>
+
+                <h3>7. Limitation of Liability</h3>
+                <p>We are not liable for direct or indirect losses arising from site use, including service interruptions, third-party content, or reliance on directory information.</p>
+
+                <h3>8. Indemnification</h3>
+                <p>You agree to indemnify Frankfurt Expat Hub and its team against claims arising from your use of the site or breach of these terms.</p>
+
+                <h3>9. Modifications</h3>
+                <p>We may update these Terms periodically. Continued use after updates constitutes acceptance of the revised version.</p>
+
+                <h3>10. Governing Law</h3>
+                <p>These Terms are governed by the laws of Germany. Disputes are subject to the exclusive jurisdiction of courts in Frankfurt am Main.</p>
+
+                <h3>11. Contact</h3>
+                <p>Questions about these terms? Email <strong>legal@frankfurtexpatservices.com</strong>.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About Us</a>
+        </div>
+        <p>&copy; 2025 Frankfurt Expat Hub &bull; Free Tools · Trusted Services · Community Focused</p>
+    </footer>
+</body>
+</html>
